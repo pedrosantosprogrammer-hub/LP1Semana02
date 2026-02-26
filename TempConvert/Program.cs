@@ -1,12 +1,18 @@
 ﻿using System;
+using System.Globalization;
 
-namespace TempConvert
+class Program
 {
-    public class Program
+    static void Main()
     {
-        private static void Main(string[] args)
-        {
-            Console.WriteLine("Hello LP!");
-        }
+        CultureInfo.CurrentCulture = CultureInfo.InvariantCulture;
+
+        Console.Write("Temperature: ");
+        double temperature = double.Parse(Console.ReadLine());
+
+        Console.Write("Unit (C/F): ");
+        string unit = Console.ReadLine().ToUpper();
+
+    
     }
 }
