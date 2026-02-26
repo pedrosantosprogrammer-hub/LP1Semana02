@@ -29,6 +29,9 @@ class Program
                 Console.WriteLine($"Absolute value: {Math.Abs(converted):F2}");
                 break;
 
+            default:
+                Console.WriteLine("Invalid unit.");
+                break;
         }
     }
 }
